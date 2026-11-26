@@ -1,8 +1,8 @@
-# 🦅 Deep Learning for Water Potability
+# 🦅 Machine Learning for Water Potability
 **"Piercing through chemical noise to find the truth of potability."**
 
-## 1. The Philosophy of Deep Learning for Water Potability
-In chess, a victory is rarely the result of a single move, but rather the cumulative strength of a well-placed pawn chain. Similarly, **Project Raven** treats data science as a systematic arrangement of logical layers. While image data (like MNIST) offers clear spatial signals, water quality data is "shadowy" and non-linear. This project utilises an Artificial Neural Network (ANN) to calculate the hidden interactions between 9 distinct chemical features.
+## 1. The Philosophy of Machine Learning for Water Potability
+In chess, victory rarely comes from a single move, but from the cumulative strength of a well-placed pawn chain. Similarly, **ML for water potability** treats data science as a systematic arrangement of logical layers. While image data (like MNIST) offers clear spatial signals, water quality data is "shadowy" and non-linear. This project uses an Artificial Neural Network (ANN) to model the hidden interactions among 9 distinct chemical features.
 
 ---
 
@@ -19,7 +19,7 @@ We identified significant "blind spots" in the dataset:
 In a world of "emotional blackmail" and noisy data, balance is essential. We used **Stratified Splitting** to ensure the 60:40 ratio of *Non-Potable* to *Potable* water was perfectly preserved in both training and testing sets, preventing the model from becoming biased.
 
 ### 📏 Stage 3: The Equaliser (Scaling)
-Because features like `Solids` exist in the thousands while `ph` exists in single digits, we applied ** Standardisation ** (`StandardScaler`). This levels the battlefield, ensuring every chemical feature has an equal "voice" in the neural network.
+Because features like `Solids` exist in the thousands while `pH` exists in single digits, we applied ** Standardisation ** (`StandardScaler`). This levels the battlefield, ensuring every chemical feature has an equal "voice" in the neural network.
 
 ---
 
@@ -42,7 +42,7 @@ Through an exhaustive **Grid Search**, the Raven found its optimal flight path:
 ---
 
 ## 4. Key Insights
-* **The Bayes Error Limit:** Unlike MNIST where 98% is possible, Water Potability is "noisy." Achieving ~68% represents a model that has learned the maximum signal available without over-fitting to the noise.
+* **The Bayes Error Limit:** Unlike MNIST, where 98% is possible, Water Potability is "noisy." Achieving ~68% represents a model that has learned the maximum signal available without overfitting to the noise.
 * **Non-Linear Truth:** Correlation analysis showed near-zero linear relationships, confirming that Deep Learning's non-linear activation functions were mandatory for success.
 
 ---
