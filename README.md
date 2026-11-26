@@ -1,8 +1,8 @@
-# 🦅 Project Raven: Deep Learning for Water Potability
+# 🦅 Deep Learning for Water Potability
 **"Piercing through chemical noise to find the truth of potability."**
 
-## 1. The Philosophy of Project Raven
-In chess, a victory is rarely the result of a single move, but rather the cumulative strength of a well-placed pawn chain. Similarly, **Project Raven** treats data science as a systematic arrangement of logical layers. While image data (like MNIST) offers clear spatial signals, water quality data is "shadowy" and non-linear. This project utilizes an Artificial Neural Network (ANN) to calculate the hidden interactions between 9 distinct chemical features.
+## 1. The Philosophy of Deep Learning for Water Potability
+In chess, a victory is rarely the result of a single move, but rather the cumulative strength of a well-placed pawn chain. Similarly, **Project Raven** treats data science as a systematic arrangement of logical layers. While image data (like MNIST) offers clear spatial signals, water quality data is "shadowy" and non-linear. This project utilises an Artificial Neural Network (ANN) to calculate the hidden interactions between 9 distinct chemical features.
 
 ---
 
@@ -18,8 +18,8 @@ We identified significant "blind spots" in the dataset:
 ### ⚖️ Stage 2: Stratified Balance
 In a world of "emotional blackmail" and noisy data, balance is essential. We used **Stratified Splitting** to ensure the 60:40 ratio of *Non-Potable* to *Potable* water was perfectly preserved in both training and testing sets, preventing the model from becoming biased.
 
-### 📏 Stage 3: The Equalizer (Scaling)
-Because features like `Solids` exist in the thousands while `ph` exists in single digits, we applied **Standardization** (`StandardScaler`). This levels the battlefield, ensuring every chemical feature has an equal "voice" in the neural network.
+### 📏 Stage 3: The Equaliser (Scaling)
+Because features like `Solids` exist in the thousands while `ph` exists in single digits, we applied ** Standardisation ** (`StandardScaler`). This levels the battlefield, ensuring every chemical feature has an equal "voice" in the neural network.
 
 ---
 
@@ -34,7 +34,7 @@ We moved beyond traditional Machine Learning (Random Forest) to a higher-capacit
 
 ### 🏆 The Winning Move (Hyperparameters)
 Through an exhaustive **Grid Search**, the Raven found its optimal flight path:
-* **Optimizer:** Adam (Adaptive Moment Estimation)
+* ** Optimiser:** Adam (Adaptive Moment Estimation)
 * **Learning Rate:** $0.0001$
 * **Batch Size:** 16 (Stochastic noise to escape local minima)
 * **Final Stability Accuracy:** **~68.29%**
